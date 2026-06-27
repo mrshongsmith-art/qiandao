@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime data
+signin.db
+tmp/
+
+# Local environment files
+.env
+.venv/
+venv/
